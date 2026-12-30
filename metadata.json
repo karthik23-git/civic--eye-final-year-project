@@ -1,0 +1,6 @@
+{
+  "name": "Civic Eye",
+  "description": "Civic issue reporting and neighborhood monitoring app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

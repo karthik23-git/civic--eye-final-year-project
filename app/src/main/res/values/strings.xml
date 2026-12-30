@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Civic Eye</string>
+    <string name="brand_tagline">Smart Civic Monitoring &amp; Reporting</string>
+    <string name="foundation_ready_badge">Workspace Ready</string>
+    <string name="foundation_ready_title">Civic Eye is initialized</string>
+    <string name="foundation_ready_body">Your app branding, adaptive icon, typography, and Material 3 theme are set up. Share your first module specification whenever you are ready to build.</string>
+    <string name="cd_civic_eye_logo">Civic Eye emblem</string>
+    <string name="cd_status_ready">Ready indicator</string>
+</resources>
